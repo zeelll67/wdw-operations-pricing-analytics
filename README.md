@@ -18,3 +18,6 @@ End-to-end analytics engineering and business intelligence pipeline tracking liv
 1. Create and activate a virtual environment, then install dependencies from `requirements.txt`.
 2. Run `python run_pipeline.py` to ingest data, run dbt models/tests, and refresh the marts.
 3. Open `theme_park.pbix` in Power BI Desktop and select **Home -> Refresh**.
+
+## Detailed Root-Cause Analysis
+See [INSIGHTS.md](INSIGHTS.md) for a full breakdown of operational bottlenecks, dynamic pricing headroom, and stakeholder takeaways.
