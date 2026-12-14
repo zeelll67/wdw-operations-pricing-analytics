@@ -1,0 +1,7 @@
+park_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: park_analytics.duckdb
+      threads: 4

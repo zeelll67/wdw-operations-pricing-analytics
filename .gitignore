@@ -1,0 +1,15 @@
+﻿.venv/
+__pycache__/
+*.pyc
+park_dbt/target/
+park_dbt/logs/
+park_dbt/dbt_packages/
+park_dbt/.user.yml
+*.duckdb
+*.duckdb.wal
+data/
+~$*.pbix
+dashboard_theme.pbix
+.env
+.DS_Store
+Thumbs.db

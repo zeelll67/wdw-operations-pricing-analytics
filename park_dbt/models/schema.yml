@@ -1,0 +1,24 @@
+version: 2
+
+models:
+  - name: stg_live_rides
+    description: Flattened and typed live ride wait times and Lightning Lane pricing.
+    columns:
+      - name: ride_name
+        tests:
+          - not_null
+
+  - name: stg_down_rides
+    description: Currently reported ride outages from Rope Drop News.
+    columns:
+      - name: ride_name
+        tests:
+          - not_null
+
+  - name: mart_park_operations
+    description: Park-level operational summary joined with current Orlando weather.
+    columns:
+      - name: feed_name
+        tests:
+          - not_null
+          - unique

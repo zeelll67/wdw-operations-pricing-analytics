@@ -1,0 +1,14 @@
+name: 'park_analytics'
+version: '1.0.0'
+config-version: 2
+
+profile: 'park_analytics'
+
+model-paths: ["models"]
+
+models:
+  park_analytics:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
